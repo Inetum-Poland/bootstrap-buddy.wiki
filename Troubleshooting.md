@@ -71,3 +71,5 @@ For a faster and more focused response, be sure to provide the following in your
 - macOS version you’re deploying to
 - MDM (name and version) you’re using
 - What troubleshooting steps you’ve already taken
+- Any relevant error messages or unexpected behavior observed
+
